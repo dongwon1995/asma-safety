@@ -1,0 +1,1749 @@
+{
+  "version": "2026-12-03-expanded-index",
+  "scope": "기존 15개 요약 및 공개 법령 조문별 검토용 색인. 법령 전문·별표 전부 아님. 키워드 및 확인사항은 검색 지원용이며 적용 여부는 원문 확인. 기존 15개 요약은 전수 재검증되지 않음.",
+  "entries": [
+    {
+      "id": "L36",
+      "law": "산업안전보건법",
+      "article": "제36조",
+      "title": "위험성평가의 실시",
+      "keywords": [
+        "위험성평가"
+      ],
+      "summary": "유해·위험요인 파악, 위험성 판단 및 감소대책 수립·이행과 근로자 참여·공유 등 관련 의무를 검토한다.",
+      "check": "근로자 참여, 실제 작업조건, 감소대책 이행 및 기록 여부",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261027&lsiSeq=291447",
+      "sourceEffective": "2026-10-27",
+      "kind": "retained_summary"
+    },
+    {
+      "id": "L29",
+      "law": "산업안전보건법",
+      "article": "제29조",
+      "title": "근로자에 대한 안전보건교육",
+      "keywords": [
+        "특별교육"
+      ],
+      "summary": "유해·위험작업 배치 시 특별교육 의무 및 관련 예외를 검토한다.",
+      "check": "근로자 유형, 실제 업무, 기존 교육 이력 및 면제·감면 여부",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261027&lsiSeq=291447",
+      "sourceEffective": "2026-10-27",
+      "kind": "retained_summary"
+    },
+    {
+      "id": "R26",
+      "law": "산업안전보건법 시행규칙",
+      "article": "제26조",
+      "title": "교육시간 및 교육내용 등",
+      "keywords": [
+        "특별교육"
+      ],
+      "summary": "법정 교육시간은 별표 4, 교육내용은 별표 5를 확인한다.",
+      "check": "현행 별표와 적용조건 및 교육 이력",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260801&lsiSeq=288431",
+      "sourceEffective": "2026-08-01",
+      "kind": "retained_summary"
+    },
+    {
+      "id": "S241",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제241조",
+      "title": "화재위험작업 시의 준수사항",
+      "keywords": [
+        "용접",
+        "용단",
+        "불티",
+        "화기",
+        "그라인더",
+        "연마",
+        "화재위험",
+        "가연물",
+        "착화",
+        "불꽃",
+        "weld"
+      ],
+      "summary": "화재위험작업 전 위험물·가연물 현황과 안전조치를 확인하고 불티 비산 예방 등 필요한 조치를 이행한다. 작업 관련 사항의 현장 게시 및 환기 조건도 검토한다.",
+      "check": "실제 화재위험작업 여부, 가연물·인화성 물질, 불티 이동 경로, 환기 및 게시 여부",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "retained_summary"
+    },
+    {
+      "id": "S241-2",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제241조의2",
+      "title": "화재감시자",
+      "keywords": [
+        "용접",
+        "용단",
+        "불티",
+        "가연물",
+        "착화",
+        "화재감시",
+        "weld"
+      ],
+      "summary": "용접·용단 작업에서 작업반경 11m 내 구조물·내부 가연물, 하부 발화 우려, 금속 격벽 반대쪽 열전도·복사 위험 등 법정 장소에 해당하면 화재감시자 배치를 검토한다. 동일 장소 상시·반복 작업 및 법정 소화·경보 설비 조건에 따른 예외가 있다.",
+      "check": "작업 종류, 거리, 하부 및 반대편 가연물, 반복작업 예외조건. 모든 화재위험작업에 일률 적용하지 않는다.",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "retained_summary"
+    },
+    {
+      "id": "E38",
+      "law": "산업안전보건법 시행규칙",
+      "article": "별표 5 제1호 라목 제38호",
+      "title": "가연물이 있는 장소에서 하는 화재위험작업",
+      "keywords": [
+        "용접",
+        "용단",
+        "불티",
+        "그라인더",
+        "연마",
+        "화기",
+        "가연물",
+        "착화",
+        "화재위험",
+        "weld"
+      ],
+      "summary": "가연물 존재와 화재위험작업이 모두 해당하는지 검토한다. 교육 주제는 준비·절차, 가연물, 불티 방지, 환기, 비상조치 등이다.",
+      "check": "가연물의 실제 존재와 작업 방식. 제241조의2 화재감시자 조건과 별개로 판단. 2025.5.30 개정본 참조.; 별표 5 최신 개정 및 적용 조건 재확인",
+      "url": "https://www.law.go.kr/flDownload.do?bylClsCd=110201&flSeq=156726675&gubun=",
+      "kind": "retained_summary"
+    },
+    {
+      "id": "S42",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제42조",
+      "title": "추락의 방지",
+      "keywords": [
+        "추락",
+        "고소",
+        "사다리",
+        "작업발판",
+        "비계",
+        "옥상",
+        "고소작업대",
+        "fall",
+        "이동식사다리",
+        "A형사다리",
+        "사다리작업",
+        "작업발판"
+      ],
+      "summary": "추락 우려 장소의 작업발판 설치 등 추락 방지조치와 조치 곤란 시의 법정 대안을 검토한다.",
+      "check": "추락 위험 위치, 발판 설치 가능 여부, 현장 높이 및 방호수단; 이동식 사다리 작업은 제4항의 적용 전제 및 안전조건 확인",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "retained_summary"
+    },
+    {
+      "id": "S43",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제43조",
+      "title": "개구부 등의 방호 조치",
+      "keywords": [
+        "개구부",
+        "난간",
+        "옥상",
+        "추락",
+        "발판",
+        "fall"
+      ],
+      "summary": "작업발판·통로 끝 및 개구부 등 추락 우려 장소에는 적정 강도의 난간 등 방호조치를 검토한다.",
+      "check": "개구부 및 가장자리 위치, 방호시설 강도·고정과 법정 예외",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "retained_summary"
+    },
+    {
+      "id": "S14",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제14조",
+      "title": "낙하물에 의한 위험의 방지",
+      "keywords": [
+        "낙하",
+        "낙하물",
+        "비래",
+        "상부작업",
+        "공구 낙하",
+        "떨어짐"
+      ],
+      "summary": "낙하물이 근로자에게 위험을 미치는 경우 보호망 등 필요한 예방조치를 검토한다.",
+      "check": "상하 동시 작업, 낙하 범위, 출입통제 및 방호시설",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "retained_summary"
+    },
+    {
+      "id": "S319",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제319조",
+      "title": "정전전로에서의 전기작업",
+      "keywords": [
+        "감전",
+        "정전",
+        "활선",
+        "분전반",
+        "배전반",
+        "충전부",
+        "전기작업",
+        "검전",
+        "전기설비",
+        "loto"
+      ],
+      "summary": "노출 충전부 부근 감전 위험 작업은 원칙적으로 전로 차단 후 수행하며 법정 예외를 확인한다. 차단·잠금·표지·잔류전하·검전 및 필요한 접지 절차를 검토한다.",
+      "check": "실제 노출 충전부 접근 여부, 차단 가능 여부, 역송전, 잠금 및 검전, 예외조건",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "retained_summary"
+    },
+    {
+      "id": "S92",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제92조",
+      "title": "정비 등의 작업 시의 운전정지 등",
+      "keywords": [
+        "정비",
+        "끼임",
+        "협착",
+        "청소",
+        "회전체",
+        "회전부",
+        "컨베이어",
+        "벨트",
+        "펌프",
+        "팬",
+        "loto"
+      ],
+      "summary": "동력기계 정비·청소·수리 등 중 위험 우려가 있으면 운전정지 및 재가동 방지 등 관련 조치를 검토한다.",
+      "check": "기계의 동력·잔류에너지, 운전정지, 재기동 방지 및 적용 예외",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "retained_summary"
+    },
+    {
+      "id": "S38",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제38조",
+      "title": "사전조사 및 작업계획서의 작성 등",
+      "keywords": [
+        "중량물",
+        "인양",
+        "크레인",
+        "지게차",
+        "굴착",
+        "해체",
+        "전기작업",
+        "고소작업대",
+        "하역",
+        "양중"
+      ],
+      "summary": "조문에 열거된 작업에 해당하는 경우 법정 사전조사 및 작업계획서 작성·이행 범위를 검토한다.",
+      "check": "제38조 각 호의 대상작업 해당 여부와 안전보건규칙 별표 4 항목",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "retained_summary"
+    },
+    {
+      "id": "S619",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제619조",
+      "title": "밀폐공간 작업 프로그램의 수립·시행",
+      "keywords": [
+        "밀폐공간",
+        "질식",
+        "탱크 내부",
+        "맨홀",
+        "피트",
+        "산소결핍",
+        "유해가스"
+      ],
+      "summary": "밀폐공간 작업에 해당하면 작업 프로그램 수립·시행 및 작업 전 확인사항을 검토한다.",
+      "check": "법정 밀폐공간 해당 여부, 작업절차, 구조계획, 출입 및 예외",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "retained_summary"
+    },
+    {
+      "id": "S619-2",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제619조의2",
+      "title": "산소 및 유해가스 농도의 측정 및 기록 등",
+      "keywords": [
+        "밀폐공간",
+        "질식",
+        "탱크 내부",
+        "맨홀",
+        "피트",
+        "산소결핍",
+        "유해가스"
+      ],
+      "summary": "밀폐공간 작업 전 및 재개 시 산소·유해가스 측정 및 평가와 기록 의무를 검토한다.",
+      "check": "측정자, 장소·시점, 측정결과, 적정공기 유지 및 기록",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "retained_summary"
+    },
+    {
+      "id": "S620",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제620조",
+      "title": "환기 등",
+      "keywords": [
+        "밀폐공간",
+        "질식",
+        "탱크 내부",
+        "맨홀",
+        "피트",
+        "산소결핍",
+        "유해가스"
+      ],
+      "summary": "밀폐공간 작업 전·중 적정공기 상태 유지에 필요한 환기 및 관련 법정 예외를 검토한다.",
+      "check": "환기 설비, 측정값, 호흡보호구 및 특례조건",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "retained_summary"
+    },
+    {
+      "id": "L3",
+      "law": "산업안전보건법",
+      "article": "제3조",
+      "title": "적용 범위",
+      "keywords": [
+        "적용범위",
+        "업종",
+        "상시근로자"
+      ],
+      "summary": "사업 종류와 규모 등에 따른 적용 예외 검토",
+      "check": "시행령 별표 1 확인",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261027&lsiSeq=291447",
+      "sourceEffective": "2026-10-27",
+      "kind": "review_index"
+    },
+    {
+      "id": "L37",
+      "law": "산업안전보건법",
+      "article": "제37조",
+      "title": "안전보건표지의 설치ㆍ부착",
+      "keywords": [
+        "안전표지",
+        "경고표지",
+        "안전보건표지",
+        "표지판"
+      ],
+      "summary": "위험 경고 및 비상안내 표지 설치 검토",
+      "check": "표지 위치, 외국인 근로자 언어",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261027&lsiSeq=291447",
+      "sourceEffective": "2026-10-27",
+      "kind": "review_index"
+    },
+    {
+      "id": "L38",
+      "law": "산업안전보건법",
+      "article": "제38조",
+      "title": "안전조치",
+      "keywords": [
+        "기계",
+        "추락",
+        "감전",
+        "화재",
+        "폭발",
+        "낙하",
+        "붕괴",
+        "중량물"
+      ],
+      "summary": "설비 및 작업방법에 따른 사고 예방조치 검토",
+      "check": "구체 기준은 안전보건규칙 확인",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261027&lsiSeq=291447",
+      "sourceEffective": "2026-10-27",
+      "kind": "review_index"
+    },
+    {
+      "id": "L39",
+      "law": "산업안전보건법",
+      "article": "제39조",
+      "title": "보건조치",
+      "keywords": [
+        "분진",
+        "흄",
+        "소음",
+        "진동",
+        "고열",
+        "한파",
+        "폭염",
+        "근골격계",
+        "유해가스"
+      ],
+      "summary": "노출 및 작업환경으로 인한 건강장해 예방",
+      "check": "노출 측정, 환기, 작업시간",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261027&lsiSeq=291447",
+      "sourceEffective": "2026-10-27",
+      "kind": "review_index"
+    },
+    {
+      "id": "L40",
+      "law": "산업안전보건법",
+      "article": "제40조",
+      "title": "근로자의 안전조치 및 보건조치 준수",
+      "keywords": [
+        "보호구",
+        "안전수칙",
+        "안전조치"
+      ],
+      "summary": "근로자의 법정 안전보건조치 준수",
+      "check": "구체적 준수 대상 확인",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261027&lsiSeq=291447",
+      "sourceEffective": "2026-10-27",
+      "kind": "review_index"
+    },
+    {
+      "id": "L41",
+      "law": "산업안전보건법",
+      "article": "제41조",
+      "title": "고객의 폭언 등으로 인한 건강장해 예방조치 등",
+      "keywords": [
+        "폭언",
+        "폭행",
+        "민원",
+        "고객응대"
+      ],
+      "summary": "고객응대 건강장해 예방 및 보호조치",
+      "check": "업무 유형, 피해 발생 여부",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261027&lsiSeq=291447",
+      "sourceEffective": "2026-10-27",
+      "kind": "review_index"
+    },
+    {
+      "id": "L61",
+      "law": "산업안전보건법",
+      "article": "제61조",
+      "title": "적격 수급인 선정 의무",
+      "keywords": [
+        "도급",
+        "수급인",
+        "협력업체"
+      ],
+      "summary": "산재 예방 역량을 갖춘 수급인 선정",
+      "check": "업체 평가 자료",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261027&lsiSeq=291447",
+      "sourceEffective": "2026-10-27",
+      "kind": "review_index"
+    },
+    {
+      "id": "L62",
+      "law": "산업안전보건법",
+      "article": "제62조",
+      "title": "안전보건총괄책임자",
+      "keywords": [
+        "도급",
+        "총괄책임자",
+        "협력업체"
+      ],
+      "summary": "도급 관계의 안전보건 총괄 책임 체계",
+      "check": "시행령상 지정 대상",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261027&lsiSeq=291447",
+      "sourceEffective": "2026-10-27",
+      "kind": "review_index"
+    },
+    {
+      "id": "L63",
+      "law": "산업안전보건법",
+      "article": "제63조",
+      "title": "도급인의 안전조치 및 보건조치",
+      "keywords": [
+        "도급",
+        "협력업체",
+        "시설관리",
+        "하도급"
+      ],
+      "summary": "도급 사업장의 안전보건 시설 및 조치 검토",
+      "check": "도급관계, 직접 작업행동 지시 제외",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261027&lsiSeq=291447",
+      "sourceEffective": "2026-10-27",
+      "kind": "review_index"
+    },
+    {
+      "id": "L64",
+      "law": "산업안전보건법",
+      "article": "제64조",
+      "title": "도급에 따른 산업재해 예방조치",
+      "keywords": [
+        "협력업체",
+        "혼재작업",
+        "도급",
+        "협의체",
+        "합동점검",
+        "순회점검"
+      ],
+      "summary": "협의체ㆍ점검ㆍ교육지원ㆍ특별교육 확인 및 혼재 작업 조정",
+      "check": "작업시간, 교육 기록, 점검 기록",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261027&lsiSeq=291447",
+      "sourceEffective": "2026-10-27",
+      "kind": "review_index"
+    },
+    {
+      "id": "L65",
+      "law": "산업안전보건법",
+      "article": "제65조",
+      "title": "도급인의 안전 및 보건에 관한 정보 제공 등",
+      "keywords": [
+        "배관",
+        "저장탱크",
+        "도급",
+        "질식",
+        "화학설비"
+      ],
+      "summary": "법정 대상 도급작업의 사전 안전보건정보 제공",
+      "check": "대상 설비 및 물질 확인",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261027&lsiSeq=291447",
+      "sourceEffective": "2026-10-27",
+      "kind": "review_index"
+    },
+    {
+      "id": "L66",
+      "law": "산업안전보건법",
+      "article": "제66조",
+      "title": "도급인의 관계수급인에 대한 시정조치",
+      "keywords": [
+        "도급",
+        "시정조치",
+        "협력업체"
+      ],
+      "summary": "관계수급인의 법 위반 시 시정조치 검토",
+      "check": "법 위반 및 계약 관계 확인",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261027&lsiSeq=291447",
+      "sourceEffective": "2026-10-27",
+      "kind": "review_index"
+    },
+    {
+      "id": "D2",
+      "law": "산업안전보건법 시행령",
+      "article": "제2조",
+      "title": "적용범위 등",
+      "keywords": [
+        "업종",
+        "상시근로자",
+        "적용범위"
+      ],
+      "summary": "법 적용 예외 사업장 구분",
+      "check": "별표 1 및 한국표준산업분류",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260801&lsiSeq=288347",
+      "sourceEffective": "2026-08-01",
+      "kind": "review_index"
+    },
+    {
+      "id": "D11",
+      "law": "산업안전보건법 시행령",
+      "article": "제11조",
+      "title": "도급인이 지배ㆍ관리하는 장소",
+      "keywords": [
+        "도급",
+        "지배관리",
+        "안전난간",
+        "붕괴",
+        "비계"
+      ],
+      "summary": "법에서 정한 지배ㆍ관리 장소 분류",
+      "check": "법 제10조제2항의 위임 범위 확인",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260801&lsiSeq=288347",
+      "sourceEffective": "2026-08-01",
+      "kind": "review_index"
+    },
+    {
+      "id": "D13",
+      "law": "산업안전보건법 시행령",
+      "article": "제13조",
+      "title": "이사회 보고ㆍ승인 대상 회사 등",
+      "keywords": [
+        "이사회",
+        "안전보건계획",
+        "경영방침"
+      ],
+      "summary": "안전보건계획 보고 대상 및 내용",
+      "check": "회사 규모와 업종",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260801&lsiSeq=288347",
+      "sourceEffective": "2026-08-01",
+      "kind": "review_index"
+    },
+    {
+      "id": "D14",
+      "law": "산업안전보건법 시행령",
+      "article": "제14조",
+      "title": "안전보건관리책임자의 선임 등",
+      "keywords": [
+        "안전보건관리책임자",
+        "선임"
+      ],
+      "summary": "선임 대상 및 업무지원 검토",
+      "check": "별표 2 및 증빙",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260801&lsiSeq=288347",
+      "sourceEffective": "2026-08-01",
+      "kind": "review_index"
+    },
+    {
+      "id": "D15",
+      "law": "산업안전보건법 시행령",
+      "article": "제15조",
+      "title": "관리감독자의 업무 등",
+      "keywords": [
+        "관리감독자",
+        "작업지휘",
+        "점검",
+        "보호구"
+      ],
+      "summary": "설비 점검, 작업환경 관리 등 관리감독 업무",
+      "check": "실제 지휘감독 관계 확인",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260801&lsiSeq=288347",
+      "sourceEffective": "2026-08-01",
+      "kind": "review_index"
+    },
+    {
+      "id": "R6",
+      "law": "산업안전보건법 시행규칙",
+      "article": "제6조",
+      "title": "도급인의 안전ㆍ보건 조치 장소",
+      "keywords": [
+        "도급",
+        "화재",
+        "폭발",
+        "용접",
+        "용단"
+      ],
+      "summary": "시행령 제11조제15호의 위험 장소 확인",
+      "check": "위임조문과 장소 조건",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260801&lsiSeq=288431",
+      "sourceEffective": "2026-08-01",
+      "kind": "review_index"
+    },
+    {
+      "id": "R72",
+      "law": "산업안전보건법 시행규칙",
+      "article": "제72조",
+      "title": "산업재해 기록 등",
+      "keywords": [
+        "산업재해",
+        "사고기록",
+        "재발방지"
+      ],
+      "summary": "재해 기록 및 보존 항목 검토",
+      "check": "사고 경위 및 재발방지 계획",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260801&lsiSeq=288431",
+      "sourceEffective": "2026-08-01",
+      "kind": "review_index"
+    },
+    {
+      "id": "R73",
+      "law": "산업안전보건법 시행규칙",
+      "article": "제73조",
+      "title": "산업재해 발생 보고 등",
+      "keywords": [
+        "산업재해",
+        "사망",
+        "휴업",
+        "산업재해조사표"
+      ],
+      "summary": "재해 보고 대상과 기한 검토",
+      "check": "휴업일수, 발생일, 예외",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260801&lsiSeq=288431",
+      "sourceEffective": "2026-08-01",
+      "kind": "review_index"
+    },
+    {
+      "id": "R79",
+      "law": "산업안전보건법 시행규칙",
+      "article": "제79조",
+      "title": "협의체의 구성 및 운영",
+      "keywords": [
+        "협의체",
+        "도급",
+        "작업공정",
+        "회의"
+      ],
+      "summary": "도급 협의체 구성과 정기 회의 검토",
+      "check": "월 1회 이상 회의 및 기록",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260801&lsiSeq=288431",
+      "sourceEffective": "2026-08-01",
+      "kind": "review_index"
+    },
+    {
+      "id": "R80",
+      "law": "산업안전보건법 시행규칙",
+      "article": "제80조",
+      "title": "도급사업 시의 안전ㆍ보건조치 등",
+      "keywords": [
+        "도급",
+        "순회점검",
+        "안전교육지원"
+      ],
+      "summary": "업종별 순회점검 주기 및 교육 협조",
+      "check": "업종 분류, 주기, 기록",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260801&lsiSeq=288431",
+      "sourceEffective": "2026-08-01",
+      "kind": "review_index"
+    },
+    {
+      "id": "R81",
+      "law": "산업안전보건법 시행규칙",
+      "article": "제81조",
+      "title": "위생시설의 설치 등 협조",
+      "keywords": [
+        "휴게시설",
+        "세면시설",
+        "탈의실",
+        "도급"
+      ],
+      "summary": "위생시설 제공 및 협조 검토",
+      "check": "사용 가능 여부 및 설치 기준",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260801&lsiSeq=288431",
+      "sourceEffective": "2026-08-01",
+      "kind": "review_index"
+    },
+    {
+      "id": "R82",
+      "law": "산업안전보건법 시행규칙",
+      "article": "제82조",
+      "title": "도급사업의 합동 안전ㆍ보건점검",
+      "keywords": [
+        "합동점검",
+        "도급",
+        "수급인"
+      ],
+      "summary": "점검반 구성 및 업종별 정기점검 검토",
+      "check": "참여자, 주기, 업종",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260801&lsiSeq=288431",
+      "sourceEffective": "2026-08-01",
+      "kind": "review_index"
+    },
+    {
+      "id": "R83",
+      "law": "산업안전보건법 시행규칙",
+      "article": "제83조",
+      "title": "안전ㆍ보건 정보제공 등",
+      "keywords": [
+        "도급",
+        "위험물질",
+        "화학설비",
+        "정보제공"
+      ],
+      "summary": "법정 작업 사전 정보 제공 문서 검토",
+      "check": "제65조 해당 여부, 전달 기록",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260801&lsiSeq=288431",
+      "sourceEffective": "2026-08-01",
+      "kind": "review_index"
+    },
+    {
+      "id": "S3",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제3조",
+      "title": "전도의 방지",
+      "keywords": [
+        "전도",
+        "미끄러짐",
+        "물기",
+        "넘어짐",
+        "적재물"
+      ],
+      "summary": "바닥 상태와 자재 전도 방지 검토",
+      "check": "바닥 오염, 고정 상태",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S4",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제4조",
+      "title": "작업장의 청결",
+      "keywords": [
+        "정리정돈",
+        "청소",
+        "폐기물"
+      ],
+      "summary": "작업장 청결 및 폐기물 관리",
+      "check": "정리 상태, 폐기 위치",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S4-2",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제4조의2",
+      "title": "분진의 흩날림 방지",
+      "keywords": [
+        "분진",
+        "먼지",
+        "비산",
+        "연마"
+      ],
+      "summary": "분진 비산 방지 조치 검토",
+      "check": "발생원, 억제 방법",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S5",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제5조",
+      "title": "오염된 바닥의 세척 등",
+      "keywords": [
+        "오염",
+        "배수",
+        "소독",
+        "악취"
+      ],
+      "summary": "오염 가능 바닥ㆍ벽 세척 및 배수 관리",
+      "check": "물 사용, 바닥 재질",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S6",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제6조",
+      "title": "오물의 처리 등",
+      "keywords": [
+        "폐기물",
+        "오물",
+        "병원체",
+        "소독"
+      ],
+      "summary": "오염 및 폐기물 처리 시 노출 방지",
+      "check": "폐기물 종류, 처리방법",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S7",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제7조",
+      "title": "채광 및 조명",
+      "keywords": [
+        "조명",
+        "눈부심",
+        "채광"
+      ],
+      "summary": "눈부심 및 명암차 관리",
+      "check": "실제 작업 조명",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S8",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제8조",
+      "title": "조도",
+      "keywords": [
+        "조도",
+        "어두움",
+        "조명",
+        "럭스"
+      ],
+      "summary": "작업 종류별 조도 기준 검토",
+      "check": "실측 조도와 작업 분류",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S9",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제9조",
+      "title": "작업발판 등",
+      "keywords": [
+        "작업높이",
+        "발판",
+        "작업자세"
+      ],
+      "summary": "조작 위치에 적합한 발판 및 높이 조정",
+      "check": "설비 높이, 작업자 신체조건",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S10",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제10조",
+      "title": "작업장의 창문",
+      "keywords": [
+        "창문",
+        "유리창",
+        "창문청소"
+      ],
+      "summary": "창문 조작 및 청소의 안전 확보",
+      "check": "개폐ㆍ청소 방식",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S11",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제11조",
+      "title": "작업장의 출입구",
+      "keywords": [
+        "출입구",
+        "보행자",
+        "하역기계",
+        "계단"
+      ],
+      "summary": "출입구 구조 및 보행자 충돌 예방",
+      "check": "동선, 경보, 계단 인접",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S12",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제12조",
+      "title": "동력으로 작동되는 문의 설치 조건",
+      "keywords": [
+        "자동문",
+        "셔터",
+        "동력문",
+        "끼임"
+      ],
+      "summary": "동력문 끼임 예방 및 정지장치 검토",
+      "check": "비상정지 및 예외 조건",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S15",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제15조",
+      "title": "투하설비 등",
+      "keywords": [
+        "투하",
+        "낙하",
+        "폐기물투하"
+      ],
+      "summary": "높은 곳에서 물체 투하 시 안전조치 검토",
+      "check": "투하 높이와 감시인",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S16",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제16조",
+      "title": "위험물 등의 보관",
+      "keywords": [
+        "위험물",
+        "가연성",
+        "인화성",
+        "저장",
+        "보관"
+      ],
+      "summary": "별표 1 위험물질 보관 및 작업장 반입량 검토",
+      "check": "물질 분류와 보관 장소",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S17",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제17조",
+      "title": "비상구의 설치",
+      "keywords": [
+        "비상구",
+        "대피",
+        "위험물",
+        "피난"
+      ],
+      "summary": "위험물 취급 작업장 비상구 기준 검토",
+      "check": "별표 1 해당 여부, 예외 및 실측",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S18",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제18조",
+      "title": "비상구 등의 유지",
+      "keywords": [
+        "비상구",
+        "피난통로",
+        "대피",
+        "적치"
+      ],
+      "summary": "비상구 및 비상통로 사용 가능 상태 유지",
+      "check": "잠금, 적치, 접근성",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S21",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제21조",
+      "title": "통로의 조명",
+      "keywords": [
+        "통로",
+        "조도",
+        "지하실",
+        "조명"
+      ],
+      "summary": "안전 통행 조명 및 예외 검토",
+      "check": "통로 조도, 상시 통행 여부",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S22",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제22조",
+      "title": "통로의 설치",
+      "keywords": [
+        "통로",
+        "보행",
+        "장애물",
+        "적치",
+        "통행"
+      ],
+      "summary": "안전통로 확보ㆍ표시 및 장애물 관리",
+      "check": "통로 높이와 장애물",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S23",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제23조",
+      "title": "가설통로의 구조",
+      "keywords": [
+        "가설통로",
+        "경사로",
+        "미끄럼",
+        "난간"
+      ],
+      "summary": "가설통로 구조와 추락 예방 검토",
+      "check": "경사, 손잡이, 발판",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S24",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제24조",
+      "title": "사다리식 통로 등의 구조",
+      "keywords": [
+        "사다리",
+        "고정식사다리",
+        "접이식사다리",
+        "통로"
+      ],
+      "summary": "사다리식 통로 구조와 안정성 검토",
+      "check": "통로용인지 작업용인지 구분",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S26",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제26조",
+      "title": "계단의 강도",
+      "keywords": [
+        "계단",
+        "계단참",
+        "하중",
+        "낙하"
+      ],
+      "summary": "계단 및 계단참의 구조적 강도 확인",
+      "check": "설계하중, 구멍 재료",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S27",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제27조",
+      "title": "계단의 폭",
+      "keywords": [
+        "계단",
+        "계단폭",
+        "적치",
+        "비상계단"
+      ],
+      "summary": "계단 폭과 적치 방지 검토",
+      "check": "실측 및 예외 계단 종류",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S33",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제33조",
+      "title": "보호구의 관리",
+      "keywords": [
+        "보호구",
+        "안전모",
+        "방진마스크",
+        "필터"
+      ],
+      "summary": "보호구 점검ㆍ수리ㆍ교환 관리",
+      "check": "손상, 청결, 소모품",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S41",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제41조",
+      "title": "운전위치의 이탈금지",
+      "keywords": [
+        "양중기",
+        "크레인",
+        "운전석",
+        "이탈"
+      ],
+      "summary": "법정 기계 운전 중 위치 이탈 방지",
+      "check": "기계 종류 및 하중 상태",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S44",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제44조",
+      "title": "안전대의 부착설비 등",
+      "keywords": [
+        "안전대",
+        "안전고리",
+        "앵커",
+        "생명줄",
+        "추락"
+      ],
+      "summary": "안전대 부착설비 및 사용 전 점검",
+      "check": "설치 위치, 높이, 상태",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S48",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제48조",
+      "title": "울타리의 설치",
+      "keywords": [
+        "피트",
+        "호퍼",
+        "구덩이",
+        "가열용기"
+      ],
+      "summary": "떨어짐 위험 설비의 울타리 검토",
+      "check": "설비 구조, 울타리 높이",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S49",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제49조",
+      "title": "조명의 유지",
+      "keywords": [
+        "고소작업",
+        "조명",
+        "야간"
+      ],
+      "summary": "높은 곳 작업의 조명 유지",
+      "check": "작업높이, 조도",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S50",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제50조",
+      "title": "토사등에 의한 위험 방지",
+      "keywords": [
+        "토사",
+        "굴착",
+        "붕괴",
+        "침하"
+      ],
+      "summary": "토사 및 구축물 붕괴 방지",
+      "check": "지반, 지하수, 지보공",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S51",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제51조",
+      "title": "구축물등의 안전 유지",
+      "keywords": [
+        "구축물",
+        "하중",
+        "붕괴",
+        "구조물",
+        "진동"
+      ],
+      "summary": "설계도서에 따른 구조 안전 유지",
+      "check": "도면, 시방서, 실제 하중",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S52",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제52조",
+      "title": "구축물등의 안전성 평가",
+      "keywords": [
+        "균열",
+        "침하",
+        "붕괴",
+        "화재",
+        "구조변경"
+      ],
+      "summary": "법정 상황의 구조검토ㆍ안전진단",
+      "check": "손상 정도, 평가 대상 조건",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S58",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제58조",
+      "title": "비계의 점검 및 보수",
+      "keywords": [
+        "비계",
+        "발판",
+        "침하",
+        "비계점검"
+      ],
+      "summary": "악천후 및 변경 후 비계 점검ㆍ보수",
+      "check": "연결부, 발판, 기둥 상태",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S300",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제300조",
+      "title": "기밀시험시의 위험 방지",
+      "keywords": [
+        "기밀시험",
+        "질소",
+        "압력시험",
+        "배관",
+        "파열"
+      ],
+      "summary": "불활성가스 압력시험 시 파열 및 잔류가스 방지",
+      "check": "압력계, 환기, 설비 고정",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S301",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제301조",
+      "title": "전기 기계ㆍ기구 등의 충전부 방호",
+      "keywords": [
+        "충전부",
+        "분전반",
+        "배전반",
+        "활선",
+        "감전"
+      ],
+      "summary": "노출 충전부의 접촉ㆍ접근 방지",
+      "check": "외함, 절연, 접근 통제",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S302",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제302조",
+      "title": "전기 기계ㆍ기구의 접지",
+      "keywords": [
+        "접지",
+        "누전",
+        "감전",
+        "전동기",
+        "수중펌프"
+      ],
+      "summary": "접지 대상 및 예외 검토",
+      "check": "접지 연결, 이중절연 등",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S304",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제304조",
+      "title": "누전차단기에 의한 감전방지",
+      "keywords": [
+        "누전차단기",
+        "습윤",
+        "임시배선",
+        "전동공구"
+      ],
+      "summary": "법정 대상 기구의 누전차단기 설치ㆍ점검",
+      "check": "전압, 장소, 정격 및 예외",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S305",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제305조",
+      "title": "과전류 차단장치",
+      "keywords": [
+        "과전류",
+        "차단기",
+        "퓨즈",
+        "단락"
+      ],
+      "summary": "과전류 차단 성능과 계통 보호 검토",
+      "check": "계통 정격, 차단용량",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S308",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제308조",
+      "title": "비상전원",
+      "keywords": [
+        "비상발전기",
+        "정전",
+        "UPS",
+        "축전지"
+      ],
+      "summary": "정전 시 재해 우려 설비의 비상전원 검토",
+      "check": "연결 부하, 용량",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S309",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제309조",
+      "title": "임시로 사용하는 전등 등의 위험 방지",
+      "keywords": [
+        "가설전등",
+        "임시조명",
+        "전구",
+        "이동전선"
+      ],
+      "summary": "임시 전등 접촉 및 파손 방지",
+      "check": "보호망, 노출 금속부",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S310",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제310조",
+      "title": "전기 기계ㆍ기구의 조작 시 등의 안전조치",
+      "keywords": [
+        "전기실",
+        "분전반",
+        "아크",
+        "전기점검"
+      ],
+      "summary": "전기 조작ㆍ보수 작업공간 및 보호 조치",
+      "check": "작업공간, 전압, 아크 위험",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S311",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제311조",
+      "title": "폭발위험장소에서 사용하는 전기 기계ㆍ기구의 선정 등",
+      "keywords": [
+        "방폭",
+        "가스폭발",
+        "분진폭발",
+        "방폭전기"
+      ],
+      "summary": "폭발위험장소의 적합한 전기기기 선택ㆍ관리",
+      "check": "위험장소 구분, 방폭 성능",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S312",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제312조",
+      "title": "변전실 등의 위치",
+      "keywords": [
+        "변전실",
+        "배전반실",
+        "폭발위험장소",
+        "양압"
+      ],
+      "summary": "폭발위험장소 내 전기실 위치 및 예외 검토",
+      "check": "위험장소, 양압, 방폭설비",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S315",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제315조",
+      "title": "통로바닥에서의 전선 등 사용 금지",
+      "keywords": [
+        "전선",
+        "이동전선",
+        "통로",
+        "케이블",
+        "전선피복"
+      ],
+      "summary": "통로 전선 사용 시 손상 예방",
+      "check": "보호덮개, 통행 및 차량",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S316",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제316조",
+      "title": "꽂음접속기의 설치ㆍ사용 시 준수사항",
+      "keywords": [
+        "콘센트",
+        "플러그",
+        "방수",
+        "습윤"
+      ],
+      "summary": "접속기 안전 설치 및 사용 검토",
+      "check": "전압, 방수형, 젖은 손",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S317",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제317조",
+      "title": "이동 및 휴대장비 등의 사용 전기 작업",
+      "keywords": [
+        "휴대장비",
+        "전동공구",
+        "전기사다리",
+        "도전성",
+        "충전부"
+      ],
+      "summary": "도전성 장비의 충전부 접촉 예방",
+      "check": "공구 재질, 전기차단 장치",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S621",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제621조",
+      "title": "인원의 점검",
+      "keywords": [
+        "밀폐공간",
+        "맨홀",
+        "탱크내부",
+        "인원점검"
+      ],
+      "summary": "밀폐공간 입퇴장 인원 확인",
+      "check": "출입 기록",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S622",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제622조",
+      "title": "출입의 금지",
+      "keywords": [
+        "밀폐공간",
+        "출입금지",
+        "맨홀",
+        "질식"
+      ],
+      "summary": "밀폐공간 사전 파악 및 출입 통제",
+      "check": "표지와 허락 여부",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S623",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제623조",
+      "title": "감시인의 배치 등",
+      "keywords": [
+        "밀폐공간",
+        "감시인",
+        "질식",
+        "구조",
+        "맨홀"
+      ],
+      "summary": "외부 감시인과 연락설비 검토",
+      "check": "감시인 배치, 신고 체계",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S624",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제624조",
+      "title": "안전대 등",
+      "keywords": [
+        "밀폐공간",
+        "안전대",
+        "구명밧줄",
+        "송기마스크",
+        "질식"
+      ],
+      "summary": "산소결핍 등으로 인한 추락 위험 보호조치",
+      "check": "구조 장비와 부착설비",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S625",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제625조",
+      "title": "대피용 기구의 비치",
+      "keywords": [
+        "밀폐공간",
+        "구조장비",
+        "공기호흡기",
+        "송기마스크"
+      ],
+      "summary": "밀폐공간 비상대피 및 구출 기구 확보",
+      "check": "장비 비치와 사용 가능 상태",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S626",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제626조",
+      "title": "상시 가동되는 급ㆍ배기 환기장치를 설치한 경우의 특례",
+      "keywords": [
+        "밀폐공간",
+        "상시환기",
+        "급배기"
+      ],
+      "summary": "상시 환기 관련 특례의 적용 여부 검토",
+      "check": "24시간 작동, 제외 장소 및 위험 조건",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S658",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제658조",
+      "title": "유해요인 조사 방법 등",
+      "keywords": [
+        "근골격계",
+        "유해요인조사",
+        "인간공학"
+      ],
+      "summary": "근로자 면담 및 적절한 조사방법 검토",
+      "check": "증상 및 작업환경 조사",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S659",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제659조",
+      "title": "작업환경 개선",
+      "keywords": [
+        "근골격계",
+        "작업자세",
+        "중량물",
+        "보조설비"
+      ],
+      "summary": "조사 결과에 따른 인간공학적 개선",
+      "check": "조사 결과 및 설비 적용",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S660",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제660조",
+      "title": "통지 및 사후조치",
+      "keywords": [
+        "근골격계",
+        "통증",
+        "증상",
+        "의학적조치"
+      ],
+      "summary": "증상 통지 후 의학적ㆍ환경 개선조치",
+      "check": "증상 및 작업 관련성",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S661",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제661조",
+      "title": "유해성 등의 주지",
+      "keywords": [
+        "근골격계",
+        "작업자세",
+        "교육",
+        "작업도구"
+      ],
+      "summary": "근골격계 위험 및 예방방법 주지",
+      "check": "교육 및 조사결과 공유",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S662",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제662조",
+      "title": "근골격계질환 예방관리 프로그램 시행",
+      "keywords": [
+        "근골격계",
+        "예방관리프로그램",
+        "노사협의"
+      ],
+      "summary": "법정 프로그램 시행 대상 검토",
+      "check": "질환자 수, 발생비율, 명령 여부",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "S663",
+      "law": "산업안전보건기준에 관한 규칙",
+      "article": "제663조",
+      "title": "중량물의 제한",
+      "keywords": [
+        "중량물",
+        "인력운반",
+        "허리",
+        "근골격계"
+      ],
+      "summary": "인력 중량물 취급 시 과도한 부담 예방",
+      "check": "무게, 자세, 작업빈도",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603",
+      "sourceEffective": "2026-03-02",
+      "kind": "review_index"
+    },
+    {
+      "id": "G1",
+      "law": "사업장 위험성평가에 관한 지침",
+      "article": "제1조",
+      "title": "목적",
+      "keywords": [
+        "위험성평가",
+        "유해위험요인",
+        "위험성평가지침"
+      ],
+      "summary": "위험성평가 방법ㆍ절차ㆍ시기의 세부 기준",
+      "check": "2026-11-04 전부개정 고시 참조",
+      "url": "https://www.law.go.kr/admRulLsInfoP.do?admRulSeq=2100000288038",
+      "sourceEffective": "2026-11-04",
+      "kind": "review_index"
+    },
+    {
+      "id": "G6",
+      "law": "사업장 위험성평가에 관한 지침",
+      "article": "제6조",
+      "title": "근로자 참여",
+      "keywords": [
+        "위험성평가",
+        "근로자참여",
+        "TBM"
+      ],
+      "summary": "실제 작업 근로자의 위험성평가 참여 검토",
+      "check": "단계별 참여 방법 및 기록",
+      "url": "https://www.law.go.kr/admRulLsInfoP.do?admRulSeq=2100000288038",
+      "sourceEffective": "2026-11-04",
+      "kind": "review_index"
+    },
+    {
+      "id": "G8",
+      "law": "사업장 위험성평가에 관한 지침",
+      "article": "제8조",
+      "title": "수행 체계",
+      "keywords": [
+        "위험성평가",
+        "수행체계",
+        "관리감독자",
+        "책임자"
+      ],
+      "summary": "위험성평가 총괄 관리 체계 검토",
+      "check": "실질 총괄자 및 역할",
+      "url": "https://www.law.go.kr/admRulLsInfoP.do?admRulSeq=2100000288038",
+      "sourceEffective": "2026-11-04",
+      "kind": "review_index"
+    }
+  ],
+  "sourceEditions": [
+    {
+      "law": "산업안전보건법",
+      "effective": "2026-10-27",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20261027&lsiSeq=291447"
+    },
+    {
+      "law": "산업안전보건법 시행령",
+      "effective": "2026-08-01",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260801&lsiSeq=288347"
+    },
+    {
+      "law": "산업안전보건법 시행규칙",
+      "effective": "2026-08-01",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260801&lsiSeq=288431"
+    },
+    {
+      "law": "산업안전보건기준에 관한 규칙",
+      "effective": "2026-03-02",
+      "url": "https://www.law.go.kr/LSW/lsInfoR.do?efYd=20260302&lsiSeq=273603"
+    },
+    {
+      "law": "사업장 위험성평가에 관한 지침",
+      "effective": "2026-11-04",
+      "url": "https://www.law.go.kr/admRulLsInfoP.do?admRulSeq=2100000288038"
+    }
+  ]
+}
