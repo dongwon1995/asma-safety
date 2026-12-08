@@ -1,5 +1,5 @@
 // ASMA service worker: app shell only. Never touches the AI server or any other origin.
-const CACHE = 'asma-shell-v434-icon3';
+const CACHE = 'asma-shell-v435';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
