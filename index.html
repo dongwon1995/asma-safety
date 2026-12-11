@@ -312,7 +312,7 @@ if(Array.isArray(rec.gateItems)&&rec.gateItems.length){root.append(el('p','작�
 root.append(el('div',rec.gate.t.replace(/ \(.*\)$/,''),'pi-gate'+(rec.gate.bad?' bad':'')));
 const edited=rec.rows.filter(r=>r.tag).length,done=rec.rows.filter(r=>r.done).length;const tail=el('div',undefined,'pi-tail');root.append(tail);tail.append(el('p',`AI가 사진으로 작성한 지적사항을 점검자가 확인했습니다.${edited?` 점검자 수정·추가 ${edited}건.`:''}${rec.removed?` AI 제시 후 점검자가 삭제한 항목 ${rec.removed}건.`:''}${rec.rows.length?` 조치 완료 ${done}/${rec.rows.length}건.`:''}\n위험성: C4 즉시 개선 · C3 작업 전 대책 · C2 일상관리·지속 관찰 · C1 수용 가능 · -S 특정 고위험작업 해당`,'pi-note'));
 const sg=el('table',undefined,'pi-sign'),str=el('tr'),sd=el('td','(서명)');sd.style.cssText='text-align:right;color:#999';str.append(el('th','점검자 확인'),sd);sg.append(str);tail.append(sg);
-const ft=el('div',undefined,'pi-foot');ft.append(el('span','ASMA v1.1.3 · AI 초안 · 점검자 확인 후 확정'),el('span',new Date().toLocaleDateString('ko-KR')+' 출력'));root.append(ft);
+const ft=el('div',undefined,'pi-foot');ft.append(el('span','ASMA v1.1.3 · AI 초안 · 점검자 확인 후 확정'));root.append(ft);
 if(dlg.open)dlg.close();let ps=$('piPage');if(!ps){ps=el('style');ps.id='piPage';document.head.append(ps)}/* 여백 0: 브라우저가 붙이는 출력 시각·페이지 번호 머리글/바닥글 제거 */ps.textContent='@page{size:A4 portrait;margin:0}body.print-report>.report-sheet.pi{padding:11mm 12mm 9mm}';document.body.classList.add('print-report');window.print()}
 window.addEventListener('afterprint',()=>{const ps=$('piPage');if(ps)ps.textContent=''});
 $('piSave').onclick=()=>{if(!result||busy)return;if(saveRec()){dlg.close();$('prStatus').textContent='순회점검 기록을 저장했습니다.'}};
