@@ -239,7 +239,9 @@ const criticalTemplates=[
 function criticalChecks(d,context){const work=[context,d.summary,...d.hazards.flatMap(x=>[x.name,x.accident,x.evidence,x.verify])].join(' ');return criticalTemplates.filter(([pattern])=>pattern.test(work)).map(([,name,item])=>`[${name} 기본 확인] ${item}`)}
 function resetGate(){gateItems=[];if(result){
 /* v1.1.3: 기본은 핵심 5개(현장 확인 3 + 최종 확인 2). C3 이상 또는 -S 위험이 있을 때만 고위험 항목을 더해 최대 10개. */
-const qs=[...new Set(result.questions.map(q=>q.trim()).filter(Boolean))].slice(0,3);
+/* "예"가 위험을 뜻하는 질문(예: 가연성 물질인가요?)은 통과 기준과 반대라 제외 */
+const riskyQ=q=>/(가연성|인화성|폭발성|유해|독성|위험한|누출|노출|부식성|고압|활선|충전부)[^?]*(인가요|입니까|있나요|있습니까|됩니까|되나요|하나요|합니까)\?*$/.test(q)&&!/(확인|조치|차단|대책|제거|격리|준비|착용|설치|통제|비치|환기|측정|교육|승인|허가|없|않)/.test(q);
+const qs=[...new Set(result.questions.map(q=>q.trim()).filter(Boolean))].filter(q=>!riskyQ(q)).slice(0,3);
 const high=result.hazards.filter(h=>{const g=rowGrade(h).g;return g==='C4'||g==='C3'||!!h.sid}).sort((a,b)=>GRANK[rowGrade(b).g]-GRANK[rowGrade(a).g]);
 const extra=[];if(high.length){const hw=high.map(h=>[h.name,h.accident,h.evidence,h.verify].join(' ')).join(' ');for(const [pattern,name,item] of criticalTemplates)if(pattern.test(hw))extra.push({tag:'고위험 확인',text:item,kind:name});for(const h of high)extra.push({tag:'고위험 조치',text:`${h.workerRisk||h.name} — ${h.workerAction||h.control}`,kind:rowGrade(h).text})}
 gateItems.push(...qs.map(q=>({tag:'현장 확인',text:q})),...extra.slice(0,10-qs.length-2),{tag:'최종 확인',text:'현장 담당자와 실제 작업방법, 필요한 작업허가 및 안전조치를 확인했습니까?'},{tag:'최종 확인',text:'해당 특별안전보건교육의 적용 여부와 작업 전 이수 여부를 확인했습니까?'})}gateChecks=gateItems.map(()=>null);renderGate()}
@@ -306,13 +308,13 @@ root.append(el('p','ASMA · 사진 한 장으로 끝내는 안전보건관리','
 const info=el('table',undefined,'pi-info');for(const [a,b,c,d] of [['점검일시',fmtWhen(rec.when),'점검자',rec.who],['하도급사',rec.sub,'점검구역',rec.area]]){const tr=el('tr');tr.append(el('th',a),el('td',b),el('th',c),el('td',d));info.append(tr)}root.append(info);
 if(photos&&photos.length){const ph=el('div',undefined,'pi-photos');for(const src of photos){const im=el('img');im.src=src;im.alt='점검 사진';ph.append(im)}root.append(ph)}
 const tb=el('table',undefined,'pi-find'),th=el('thead'),hr=el('tr');for(const [h,w] of [['No','5%'],['지적사항','33%'],['위험성','9%'],['개선 요구사항','29%'],['조치기한','11%'],['조치결과','13%']]){const x=el('th',h);x.style.width=w;hr.append(x)}th.append(hr);tb.append(th);const body=el('tbody');
-rec.rows.forEach((r,i)=>{const tr=el('tr');cell(tr,String(i+1),'c');const a=cell(tr,r.text);if(r.tag)a.append(el('span',r.tag,'ed'));a.append(el('small',r.acc+(r.src?' · '+r.src:'')));const g=cell(tr,'','c');g.append(el('span',r.grade+(r.S?'-S':''),'gp g-'+r.grade));cell(tr,r.ctl);cell(tr,r.due,'c');const d=cell(tr,r.done?`완료${r.doneDate?'\n'+fmtMD(r.doneDate):''}`:'','c');if(r.done)d.style.cssText='color:#245b40;font-weight:700';body.append(tr)});
+rec.rows.forEach((r,i)=>{const tr=el('tr');cell(tr,String(i+1),'c');const a=cell(tr,r.text);a.append(el('small',r.acc));const g=cell(tr,'','c');g.append(el('span',r.grade+(r.S?'-S':''),'gp g-'+r.grade));cell(tr,r.ctl);cell(tr,r.due,'c');const d=cell(tr,r.done?`완료${r.doneDate?'\n'+fmtMD(r.doneDate):''}`:'','c');if(r.done)d.style.cssText='color:#245b40;font-weight:700';body.append(tr)});
 if(!rec.rows.length){const tr=el('tr'),td=el('td','지적사항 없음','c');td.colSpan=6;tr.append(td);body.append(tr)}tb.append(body);root.append(tb);
 if(Array.isArray(rec.gateItems)&&rec.gateItems.length){root.append(el('p','작업 전 확인 항목','pi-gh'));const gt=el('table',undefined,'pi-gt');rec.gateItems.forEach((x,i)=>{const tr=el('tr');cell(tr,String(i+1),'c');cell(tr,(x.kind?'['+x.kind+'] ':'')+x.text);const a=cell(tr,gateLabel(x.ans),'c');if(x.ans==='no')a.style.cssText='color:#a80024;font-weight:700';else if(!x.ans)a.style.color='#999';gt.append(tr)});root.append(gt)}
 root.append(el('div',rec.gate.t.replace(/ \(.*\)$/,''),'pi-gate'+(rec.gate.bad?' bad':'')));
-const edited=rec.rows.filter(r=>r.tag).length,done=rec.rows.filter(r=>r.done).length;const tail=el('div',undefined,'pi-tail');root.append(tail);tail.append(el('p',`AI가 사진으로 작성한 지적사항을 점검자가 확인했습니다.${edited?` 점검자 수정·추가 ${edited}건.`:''}${rec.removed?` AI 제시 후 점검자가 삭제한 항목 ${rec.removed}건.`:''}${rec.rows.length?` 조치 완료 ${done}/${rec.rows.length}건.`:''}\n위험성: C4 즉시 개선 · C3 작업 전 대책 · C2 일상관리·지속 관찰 · C1 수용 가능 · -S 특정 고위험작업 해당`,'pi-note'));
+const tail=el('div',undefined,'pi-tail');root.append(tail);tail.append(el('p',`위험성: C4 즉시 개선 · C3 작업 전 대책 · C2 일상관리·지속 관찰 · C1 수용 가능 · -S 특정 고위험작업 해당`,'pi-note'));
 const sg=el('table',undefined,'pi-sign'),str=el('tr'),sd=el('td','(서명)');sd.style.cssText='text-align:right;color:#999';str.append(el('th','점검자 확인'),sd);sg.append(str);tail.append(sg);
-const ft=el('div',undefined,'pi-foot');ft.append(el('span','ASMA v1.1.3 · AI 초안 · 점검자 확인 후 확정'));root.append(ft);
+const ft=el('div',undefined,'pi-foot');ft.append(el('span','ASMA v1.1.3'));root.append(ft);
 if(dlg.open)dlg.close();let ps=$('piPage');if(!ps){ps=el('style');ps.id='piPage';document.head.append(ps)}/* 여백 0: 브라우저가 붙이는 출력 시각·페이지 번호 머리글/바닥글 제거 */ps.textContent='@page{size:A4 portrait;margin:0}body.print-report>.report-sheet.pi{padding:11mm 12mm 9mm}';document.body.classList.add('print-report');window.print()}
 window.addEventListener('afterprint',()=>{const ps=$('piPage');if(ps)ps.textContent=''});
 $('piSave').onclick=()=>{if(!result||busy)return;if(saveRec()){dlg.close();$('prStatus').textContent='순회점검 기록을 저장했습니다.'}};
