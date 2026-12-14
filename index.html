@@ -273,7 +273,8 @@ fire:{n:'방재실·저수조',i:[['수신기에 화재·고장 신호가 없는
 roof:{n:'옥탑',i:[['출입문이 잠겨 있고 무단 출입이 통제되는가',/출입|무단|잠금/],['추락 방지 난간이 설치되어 있고 흔들림이 없는가',/난간|추락|개구부/],['사다리·점검구 덮개 상태가 양호한가',/사다리|점검구|덮개/],['배수구가 막혀 있지 않은가',/배수/],['냉각탑·실외기 주변이 정리되어 있고 고정 상태가 양호한가',/냉각탑|실외기/],['피뢰설비·안테나·간판 고정 상태가 양호한가',/피뢰|안테나|간판/],['방수층 손상이나 균열이 없는가',/방수|균열/],['강풍에 날릴 수 있는 적치물이 없는가',/강풍|날릴|날림|적치/]]},
 office:{n:'사무실',i:[['통로와 출입구에 적치물이 없고 대피 동선이 확보되어 있는가',/통로|출입구|대피|적치/],['멀티탭 문어발 배선이나 전선 손상이 없는가',/멀티탭|문어발|전선|배선/],['퇴근 후 전열기구(히터·커피포트 등) 전원 차단이 관리되는가',/전열기|전열기구|히터|커피포트|난로/],['소화기가 정위치에 있고 쉽게 꺼낼 수 있는가',/소화기/],['캐비닛·책장 상단에 낙하 위험이 있는 물건이 없는가',/캐비닛|책장|낙하|상단/],['바닥 전선이나 매트 들뜸 등 걸려 넘어질 요인이 없는가',/걸려|걸림|넘어|매트|들뜸/],['조명이 밝고 실내 환기·온습도가 적정한가',/조명|환기|온습도|온도/],['구급함이 비치되어 있고 비상연락망이 게시되어 있는가',/구급|연락망/]]}};
 const CTYPES=['floor','mech','fire','roof'];
-const SITES={'부암':['B4~B2','B1~3F','4~6F','7~9F','10~12F','13~14F','옥탑'],'데이터센터':['B2~B1','1~3F','4~5F','6~7F','옥탑'],'안락':['1~3F','4~5F','6~7F','옥탑'],'대구 태평':[],'대구 본리':[],'대구 중동':[]};
+const SITES={'부산 부암':['B4~B2','B1~3F','4~6F','7~9F','10~12F','13~14F','옥탑'],'부산 데이터센터':['B2~B1','1~3F','4~5F','6~7F','옥탑'],'부산 안락':['1~3F','4~5F','6~7F','옥탑'],'대구 태평':[],'대구 본리':[],'대구 중동':[],'대구 신천':['B2~B1','1~3F','4~6F','옥탑']};
+const siteShort=k=>k.replace(/^(부산|대구)\s*/,''),findSite=v=>{v=String(v||'');return Object.keys(SITES).find(k=>v.includes(k))||Object.keys(SITES).find(k=>v.includes(siteShort(k)))};
 const COMMON=['기계실','전기실','방재실','저수조'],ETC='직접입력';
 const typeOf=z=>/옥탑/.test(z)?'roof':/기계실|전기실/.test(z)?'mech':/방재실|저수조/.test(z)?'fire':'floor';
 const ANS_CHK=[['ok','이상없음'],['bad','이상있음'],['na','해당없음']],chkLabel=v=>(ANS_CHK.find(x=>x[0]===v)||ANS_CHK[0])[1];
@@ -294,7 +295,7 @@ $('pickRep').onclick=()=>{dlg.close();printReport(false)};
 
 
 $('pickPI').onclick=()=>{const m=loadP();if(!patrol||patrol.src!==result){initPatrol();patrol.gateAns=gateItems.map((_,i)=>gateChecks[i]||'yes');const t=analysisTime?new Date(analysisTime):new Date();$('piWhen').value=new Date(t.getTime()-t.getTimezoneOffset()*60000).toISOString().slice(0,16);
-const rs=String(resultSite||'');const site=Object.keys(SITES).find(x=>rs.includes(x))||(Object.keys(SITES).includes(m.site)||m.site?m.site:'부암');const zl=[...(SITES[site]||[]),...COMMON];const zone=zl.find(z=>rs.includes(z))||(SITES[site]||[])[0]||'';
+const rs=String(resultSite||'');const site=findSite(rs)||(m.site?(Object.keys(SITES).find(k=>k===m.site||siteShort(k)===m.site)||m.site):'부산 부암');const zl=[...(SITES[site]||[]),...COMMON];const zone=zl.find(z=>rs.includes(z))||(SITES[site]||[])[0]||'';
 Object.assign(patrol,{site,zone,ctype:typeOf(zone),office:/사무실/.test(rs),work:{on:result.focus!=='facility',permit:'yes'}});$('piJob').value='';$('piSub').value=m.sub||'';linkRows()}
 fillHist();$('piWho').value=m.who||'';$('pdChoose').hidden=true;$('pdPatrol').hidden=false;syncPlace();renderRows();renderGateEdit();renderPermit();dlg.scrollTop=0};
 function fillOpts(sel,list,val){sel.replaceChildren();for(const v of list){const [k,l]=Array.isArray(v)?v:[v,v];const o=el('option',l);o.value=k;sel.append(o)}sel.value=val}
